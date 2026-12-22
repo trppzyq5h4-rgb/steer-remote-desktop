@@ -1,0 +1,127 @@
+{
+ "version": "2026-12-23",
+ "base_url": "https://raw.githubusercontent.com/trppzyq5h4-rgb/steer-remote-desktop/main",
+ "generated_at": "2026-12-23T03:00:00Z",
+ "domain_lists": [
+  {
+   "id": "rustdesk",
+   "name_ru": "RustDesk",
+   "source_name": "блоки",
+   "format": "lst",
+   "file": "lists/rustdesk.lst",
+   "counts": {
+    "domain": 5,
+    "domain_suffix": 0,
+    "ipv4_cidr": 0
+   }
+  },
+  {
+   "id": "anydesk",
+   "name_ru": "AnyDesk",
+   "source_name": "блоки",
+   "format": "lst",
+   "file": "lists/anydesk.lst",
+   "counts": {
+    "domain": 3,
+    "domain_suffix": 0,
+    "ipv4_cidr": 0
+   }
+  },
+  {
+   "id": "teamviewer",
+   "name_ru": "TeamViewer",
+   "source_name": "блоки",
+   "format": "lst",
+   "file": "lists/teamviewer.lst",
+   "counts": {
+    "domain": 2,
+    "domain_suffix": 0,
+    "ipv4_cidr": 0
+   }
+  },
+  {
+   "id": "vnc",
+   "name_ru": "VNC (RealVNC, TightVNC, TigerVNC, UltraVNC)",
+   "source_name": "блоки",
+   "format": "lst",
+   "file": "lists/vnc.lst",
+   "counts": {
+    "domain": 5,
+    "domain_suffix": 0,
+    "ipv4_cidr": 0
+   }
+  },
+  {
+   "id": "chrome_remote",
+   "name_ru": "Chrome Remote Desktop",
+   "source_name": "блоки",
+   "format": "lst",
+   "file": "lists/chrome_remote.lst",
+   "counts": {
+    "domain": 1,
+    "domain_suffix": 0,
+    "ipv4_cidr": 0
+   }
+  },
+  {
+   "id": "radmin",
+   "name_ru": "Radmin / Radmin VPN",
+   "source_name": "блоки",
+   "format": "lst",
+   "file": "lists/radmin.lst",
+   "counts": {
+    "domain": 3,
+    "domain_suffix": 0,
+    "ipv4_cidr": 0
+   }
+  },
+  {
+   "id": "parsec",
+   "name_ru": "Parsec",
+   "source_name": "блоки",
+   "format": "lst",
+   "file": "lists/parsec.lst",
+   "counts": {
+    "domain": 3,
+    "domain_suffix": 0,
+    "ipv4_cidr": 0
+   }
+  },
+  {
+   "id": "nomachine",
+   "name_ru": "NoMachine",
+   "source_name": "блоки",
+   "format": "lst",
+   "file": "lists/nomachine.lst",
+   "counts": {
+    "domain": 1,
+    "domain_suffix": 0,
+    "ipv4_cidr": 0
+   }
+  },
+  {
+   "id": "splashtop",
+   "name_ru": "Splashtop",
+   "source_name": "блоки",
+   "format": "lst",
+   "file": "lists/splashtop.lst",
+   "counts": {
+    "domain": 1,
+    "domain_suffix": 0,
+    "ipv4_cidr": 0
+   }
+  },
+  {
+   "id": "other_remote",
+   "name_ru": "Прочие (Ammyy, Supremo, GoTo, Zoho Assist, ScreenConnect, DWService, Getscreen)",
+   "source_name": "блоки",
+   "format": "lst",
+   "file": "lists/other_remote.lst",
+   "counts": {
+    "domain": 9,
+    "domain_suffix": 0,
+    "ipv4_cidr": 0
+   }
+  }
+ ]
+}
