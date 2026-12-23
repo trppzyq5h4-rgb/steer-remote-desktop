@@ -1,7 +1,7 @@
 {
  "version": "2026-12-23",
  "base_url": "https://raw.githubusercontent.com/trppzyq5h4-rgb/steer-remote-desktop/main",
- "generated_at": "2026-12-23T09:25:00Z",
+ "generated_at": "2026-12-23T09:40:00Z",
  "domain_lists": [
   {
    "id": "assistent",
@@ -137,12 +137,12 @@
   },
   {
    "id": "hermes",
-   "name_ru": "Hermes (Гермес: API, обновления, зависимости)",
+   "name_ru": "Hermes (Гермес: сайт, API, обновления, зависимости)",
    "source_name": "блоки",
    "format": "lst",
    "file": "lists/hermes.lst",
    "counts": {
-    "domain": 20,
+    "domain": 130,
     "domain_suffix": 0,
     "ipv4_cidr": 0
    }
