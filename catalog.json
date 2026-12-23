@@ -4,6 +4,18 @@
  "generated_at": "2026-12-23T03:00:00Z",
  "domain_lists": [
   {
+   "id": "assistent",
+   "name_ru": "Ассистент (САФИБ)",
+   "source_name": "блоки",
+   "format": "lst",
+   "file": "lists/assistent.lst",
+   "counts": {
+    "domain": 2,
+    "domain_suffix": 0,
+    "ipv4_cidr": 0
+   }
+  },
+  {
    "id": "rustdesk",
    "name_ru": "RustDesk",
    "source_name": "блоки",
