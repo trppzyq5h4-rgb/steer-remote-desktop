@@ -1,7 +1,7 @@
 {
  "version": "2026-12-23",
  "base_url": "https://raw.githubusercontent.com/trppzyq5h4-rgb/steer-remote-desktop/main",
- "generated_at": "2026-12-23T09:45:00Z",
+ "generated_at": "2026-12-23T09:55:00Z",
  "domain_lists": [
   {
    "id": "hermes",
@@ -10,7 +10,7 @@
    "format": "lst",
    "file": "lists/hermes.lst",
    "counts": {
-    "domain": 130,
+    "domain": 51,
     "domain_suffix": 0,
     "ipv4_cidr": 0
    }
