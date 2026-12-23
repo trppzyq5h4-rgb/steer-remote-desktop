@@ -134,18 +134,6 @@
     "domain_suffix": 0,
     "ipv4_cidr": 0
    }
-  },
-  {
-   "id": "hermes",
-   "name_ru": "Hermes (Гермес: сайт, API, обновления, зависимости)",
-   "source_name": "блоки",
-   "format": "lst",
-   "file": "lists/hermes.lst",
-   "counts": {
-    "domain": 130,
-    "domain_suffix": 0,
-    "ipv4_cidr": 0
-   }
   }
  ]
 }
